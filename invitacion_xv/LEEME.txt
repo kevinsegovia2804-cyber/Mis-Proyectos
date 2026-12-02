@@ -1,0 +1,25 @@
+CONFIRMACIONES + DASHBOARD - XV Años María José Torres
+=======================================================
+
+La invitación guarda cada confirmación en una hoja de Google Sheets (gratis)
+y el dashboard (dashboard.html) las muestra en una página aparte con PIN.
+
+PASOS (10 minutos)
+1. Entra a https://sheets.new y crea una hoja nueva. Ponle de nombre "Confirmaciones XV".
+2. Menú Extensiones > Apps Script. Borra lo que aparezca, pega el contenido de
+   apps-script/Code.gs y cambia CAMBIA-ESTE-PIN por la clave que quieras. Guarda.
+3. Botón "Implementar" > "Nueva implementación" > tipo "Aplicación web".
+     - Ejecutar como: Yo
+     - Quién tiene acceso: Cualquier persona
+   Pulsa "Implementar", acepta los permisos de Google y copia la URL que termina en /exec.
+4. Abre js/config.js y pega esa URL en SCRIPT_URL.
+5. Sube la carpeta completa a un hosting (Vercel, Netlify...).
+     - Invitación:  tusitio.com/
+     - Dashboard:   tusitio.com/dashboard.html   (entra con tu PIN)
+
+NOTAS
+- Si cambias Code.gs después, vuelve a Implementar > Administrar implementaciones >
+  editar > "Nueva versión", para que el cambio se aplique.
+- Los datos también quedan en la hoja de Google, donde puedes verlos o exportarlos.
+- Mientras SCRIPT_URL esté vacío, el formulario usa WhatsApp (puedes poner tu número en WA).
+- No compartas el enlace del dashboard ni el PIN con los invitados.

@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<title>Confirmaciones · XV María José</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&display=swap">
+<link rel="stylesheet" href="css/dashboard.css">
+</head>
+<body>
+<header><p class="k">XV Años · María José Torres</p><h1>Confirmaciones</h1></header>
+
+<main id="lg">
+  <form id="lf" class="box">
+    <label for="pin">Ingresa tu PIN</label>
+    <input id="pin" type="password" autocomplete="current-password" inputmode="text">
+    <button class="btn f" type="submit">Entrar</button>
+    <p id="le" role="alert"></p>
+  </form>
+</main>
+
+<main id="pn" hidden>
+  <div class="bar">
+    <span id="st"></span>
+    <span><button class="btn" id="rf" type="button">Actualizar</button><button class="btn" id="csv" type="button">Descargar CSV</button><button class="btn" id="out" type="button">Salir</button></span>
+  </div>
+  <div class="stats">
+    <div><b id="s1">0</b><small>Respuestas</small></div>
+    <div class="ok"><b id="s2">0</b><small>Asistirán</small></div>
+    <div class="no"><b id="s3">0</b><small>No asistirán</small></div>
+    <div class="pp"><b id="s4">0</b><small>Personas confirmadas</small></div>
+  </div>
+  <div class="ctl">
+    <input id="q" type="search" placeholder="Buscar por nombre o mensaje">
+    <span class="chips"><button class="chip on" data-f="all" type="button">Todos</button><button class="chip" data-f="Sí" type="button">Asistirán</button><button class="chip" data-f="No" type="button">No asistirán</button></span>
+  </div>
+  <div id="ls"></div>
+</main>
+<script src="js/config.js"></script>
+<script src="js/dashboard.js"></script>
+</body>
+</html>
